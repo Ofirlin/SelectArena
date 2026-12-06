@@ -1,0 +1,67 @@
+{
+  "incident": "Final QSAR RealMLP fold workers were observed on excluded GPU 0 and that job was stopped. Prior four RealMLP cells had not had physical placement verified.",
+  "correction": "Private AutoGluon core overlay resolves logical task GPU 0 to the allocated physical GPU UUID. CUDA_VISIBLE_DEVICES is pinned by UUID; RAY_EXPERIMENTAL_NOSET_CUDA_VISIBLE_DEVICES=1. Shared installations unchanged.",
+  "policy": "All five RealMLP cells rerun and replaced irrespective of scores, with original completed results retained privately. Features, model settings, seeds, and data splits unchanged.",
+  "verification": "A direct AutoGluon/Ray routing probe passed. The retry process tree was sampled every five seconds using nvidia-smi, with stop-on-violation monitoring.",
+  "samples": 53,
+  "observed_gpu_processes": 45,
+  "authorized_physical_gpu_indices": [
+    1,
+    2,
+    3
+  ],
+  "violations_observed": 0,
+  "dependency_patch": {
+    "source_sha256": "aca4401b2eac30a6e569566dc9123ddc3a4e64367068cc0822b04d898d756917",
+    "patched_sha256": "a9d65eef1eb58073cf8219244887490625da3a34fbf974feaae327f206441d3f",
+    "change": "Map AutoGluon worker logical GPU assignment to the one explicitly allocated physical GPU UUID; no training parameters changed.",
+    "rerun_policy": "Rerun all five RealMLP cells and replace them irrespective of score; retain originals"
+  },
+  "realmlp_cells": [
+    {
+      "dataset": "clock_protein_period",
+      "physical_gpu_index": 1,
+      "seconds": 96.34772409591824,
+      "original_completed": true,
+      "original_error": 0.3386243386243386,
+      "retried_error": 0.3386243386243386,
+      "metric": "roc_auc"
+    },
+    {
+      "dataset": "clock_protein_toxicity",
+      "physical_gpu_index": 2,
+      "seconds": 91.68963418575004,
+      "original_completed": true,
+      "original_error": 0.5858725761772854,
+      "retried_error": 0.5858725761772854,
+      "metric": "roc_auc"
+    },
+    {
+      "dataset": "credit_approval",
+      "physical_gpu_index": 3,
+      "seconds": 95.09637228911743,
+      "original_completed": true,
+      "original_error": 0.06449142156862742,
+      "retried_error": 0.06449142156862742,
+      "metric": "roc_auc"
+    },
+    {
+      "dataset": "drug_induced_autoimmunity_prediction",
+      "physical_gpu_index": 1,
+      "seconds": 89.19752651173621,
+      "original_completed": true,
+      "original_error": 0.3382550335570469,
+      "retried_error": 0.3382550335570469,
+      "metric": "roc_auc"
+    },
+    {
+      "dataset": "qsar_oral_toxicity",
+      "physical_gpu_index": 2,
+      "seconds": 212.24850856000558,
+      "original_completed": false,
+      "original_error": null,
+      "retried_error": 0.17985951372853748,
+      "metric": "roc_auc"
+    }
+  ]
+}

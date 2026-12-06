@@ -1,0 +1,42 @@
+{
+  "modules": {
+    "__init__.py": {
+      "executed_sha256": "08f0c3348b60abc3fa2bf77db5d42724bb7b10db365df82203b22a37fb8e6f3a",
+      "ast_sha256": "e59c51a52a86297503727b789e6b7cc23630433934760cc6f37b772cfad65145",
+      "published_utf8_lf_sha256": "9f7a9c2af34a3bfdf51fee103fcfb2382f0f5d30f2fd46f9d9e278f59fadd7e4"
+    },
+    "engine.py": {
+      "executed_sha256": "c3f42559269eb0f4a08d487a008995c52ad81bcbc35b37deb7f4b8aceffcc653",
+      "ast_sha256": "50ffd655e7c9f12a7aed43c676066b45af799fff3b3ccd89dbb193c539120cba",
+      "published_utf8_lf_sha256": "3a645754641b733f91e039c5be0de9ee0c734e672a5570b778a69d7b8155adae"
+    },
+    "policy.py": {
+      "executed_sha256": "9f530be77e6bf0b958d5a9b37a0fd485801f4526bfdb66c7dc3676bc90406d8b",
+      "ast_sha256": "a6b3523f6c4a8ef9c69f9a6656d21a136d89b14d7307fbd6101c24de87f04c60",
+      "published_utf8_lf_sha256": "5b997e5179b26df4d19d5f1f821fd62803c618b29a78c7eeb0e7e9e3c274833b"
+    },
+    "preprocessing.py": {
+      "executed_sha256": "a8326a69d9ca3abbcc20c1f130fd2396314767d0072d2754dd77cc5dbb25bdae",
+      "ast_sha256": "993a7fa1e79a0c6f5a62d3859b825c35702ec85f94ee4d8b893e1be3266f8d47",
+      "published_utf8_lf_sha256": "706f25027eea9fc8f52bcc18d2ea17e621c75916dad2af0db3305f70933f7996"
+    },
+    "run.py": {
+      "executed_sha256": "1f6b1277ad2c9617e47808c2270f94685861baefe37ad666f75672572bdebb03",
+      "ast_sha256": "c9526886e75d4261e995d54040529f5842f705c0b5493ca630a1d90fbfcc9fe3",
+      "published_utf8_lf_sha256": "d0e107ac95f80b15078e9ed8bff837edf610bbd6de9a433441bab6b4431bf19d"
+    },
+    "search.py": {
+      "executed_sha256": "6a7cc3e7639d57ce686f547a78b6367f516c259f971bc07feebae7a8055c6834",
+      "ast_sha256": "6562a84ab7361fabcf2cd3acf230ff7af0b6f9afc7523f69be3f53844d74f173",
+      "published_utf8_lf_sha256": "606e669c1404553241d96fe561b3e02221d3ee56082a7380545c0c6e67a398dd"
+    },
+    "test_paper.py": {
+      "executed_sha256": "0f599f6b1b7a8c575a926e64148e5d097668adba62daf16739e1781d63fc6e0c",
+      "ast_sha256": "91a12a7280e657d05819b3ed492fd2a0ebbc19d4acfacd9765128c4de368be71",
+      "published_utf8_lf_sha256": "0c3c50ed7216b6cceccbf3687ba127848580b1660952c05464e87f9f131268e5"
+    }
+  },
+  "base_commit": "6f65292c9994d5d5cc22f8610c8d54ceae9ccff8",
+  "ast_hash_python_version": "3.11 (execution environment); AST dump schemas differ across Python versions",
+  "publication_difference": "Formatting and comments only. Executed bytes match pre-format snapshots; AST equality verified within Python 3.11 and within local Python 3.12.13."
+}

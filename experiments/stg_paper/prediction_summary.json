@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "prediction_cells": 25,
+  "expected_cells": 25,
+  "diagnostic_subset_ratings": {
+    "corrections": {
+      "method": "STG paper pilot",
+      "elo": 1061.8,
+      "elo_ci_low": 894.3,
+      "elo_ci_high": 1243.2
+    },
+    "current": {
+      "method": "STG current",
+      "elo": 1064.7,
+      "elo_ci_low": 901.1,
+      "elo_ci_high": 1216.6
+    }
+  },
+  "versus_current": {
+    "wins": 13,
+    "ties": 0,
+    "losses": 12
+  },
+  "by_dataset": {
+    "clock_protein_period": {
+      "wins": 1,
+      "ties": 0,
+      "losses": 4
+    },
+    "clock_protein_toxicity": {
+      "wins": 5,
+      "ties": 0,
+      "losses": 0
+    },
+    "credit_approval": {
+      "wins": 4,
+      "ties": 0,
+      "losses": 1
+    },
+    "drug_induced_autoimmunity_prediction": {
+      "wins": 3,
+      "ties": 0,
+      "losses": 2
+    },
+    "qsar_oral_toxicity": {
+      "wins": 0,
+      "ties": 0,
+      "losses": 5
+    }
+  },
+  "protocol": {
+    "policy": "Frozen V49 CV choices, primary seed2026, five diagnostic datasets only",
+    "evaluated_cases": [
+      "qsar_oral_toxicity__k32",
+      "clock_protein_period__k33",
+      "clock_protein_toxicity__k34",
+      "credit_approval__k7",
+      "drug_induced_autoimmunity_prediction__k14"
+    ],
+    "unavailable_cases": [],
+    "benchmark_unchanged": true,
+    "current_full_elo": 1291.5,
+    "outer_split": "r0f0",
+    "no_random_padding": true,
+    "expected_cells": 25,
+    "warning": "Loss-selected diagnostic subset; no full-suite Elo or automatic method promotion"
+  },
+  "overall_elo_not_recomputed": true
+}

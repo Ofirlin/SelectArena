@@ -1,0 +1,608 @@
+[
+  {
+    "id": "clock_protein_period__k33",
+    "dataset": "clock_protein_period",
+    "problem_type": "binary",
+    "target": 33,
+    "features": 1077,
+    "rows": 60,
+    "training_fingerprint": "dfbf3d1bd619b9440c4893e48bf62e7e62cd80f54ceeb85c9f6c81551c2896ad",
+    "data_sha256": "1bf4d38ff29c3d6f9f1f99fbee835ee228792f5bbe583e02fcf7de9f43600947",
+    "budget_indices": [
+      2
+    ],
+    "selected_features": [
+      "SaasC",
+      "SsOH",
+      "ETA_dBetaP",
+      "AATSC6v",
+      "MPC5",
+      "GATS8c",
+      "WPATH",
+      "SpMAD_Dzm",
+      "minHBint8",
+      "ASP-6",
+      "ETA_dEpsilon_A",
+      "AATSC3m",
+      "EE_Dzv",
+      "JGI8",
+      "AATS3i",
+      "AMW",
+      "AATSC8m",
+      "AATSC0i",
+      "AATSC4e",
+      "nddssS",
+      "SHaaNH",
+      "GATS3c",
+      "SpAD_Dzi",
+      "ATS6p",
+      "nHCsatu",
+      "minsssN",
+      "EE_Dzi",
+      "ATS5p",
+      "piPC5",
+      "minaaN",
+      "GATS1m",
+      "VE3_DzZ",
+      "MDEC-22"
+    ],
+    "source_fit_seconds": 244.77198986243457,
+    "diagnostics": {
+      "best_params": {
+        "optimizer": "sgd",
+        "learning_rate": 0.01,
+        "activation": "tanh",
+        "normalization": "realmlp_numeric",
+        "batch_size": 128,
+        "gate_lr": 0.03,
+        "hidden_dims": [
+          256,
+          256,
+          256
+        ],
+        "target": 33,
+        "lambda": 11.2,
+        "profile": 3,
+        "momentum": 0.0,
+        "initialization": "current",
+        "preserve_support": true,
+        "lambda_warmup_epochs": 0
+      },
+      "arm": "score_fix",
+      "cv": {
+        "params": {
+          "optimizer": "sgd",
+          "learning_rate": 0.01,
+          "activation": "tanh",
+          "normalization": "realmlp_numeric",
+          "batch_size": 128,
+          "gate_lr": 0.03,
+          "hidden_dims": [
+            256,
+            256,
+            256
+          ],
+          "target": 33,
+          "lambda": 11.2,
+          "profile": 3,
+          "momentum": 0.0,
+          "initialization": "current",
+          "preserve_support": true,
+          "lambda_warmup_epochs": 0
+        },
+        "valid": true,
+        "near_folds": 0,
+        "below_folds": 0,
+        "counts": [
+          1077,
+          1077,
+          1077
+        ],
+        "masked_loss": 0.6528695265452067,
+        "native_loss": 1.601442209879557,
+        "mean_excess": 1044.0,
+        "epochs": [
+          500,
+          500,
+          500
+        ],
+        "arm": "score_fix",
+        "candidate": "score_fix_refine_3",
+        "fold_losses": [
+          0.7165145874023438,
+          0.6129464626312255,
+          0.6291475296020508
+        ],
+        "correction_kind": "lambda_refinement"
+      },
+      "performance_guard": {
+        "best_masked_loss": 0.6528695265452067,
+        "best_standard_error": 0.03216436419071994,
+        "acceptable_limit": 0.6850338907359266,
+        "acceptable_candidates": 6
+      },
+      "native_count": 1077,
+      "budget_converged": false,
+      "count_within_band": false,
+      "no_random_padding": true,
+      "selection_mode": "flagged_ranking_recovery",
+      "diagnostic_only": true,
+      "version": "v49-paper-alignment"
+    }
+  },
+  {
+    "id": "clock_protein_toxicity__k34",
+    "dataset": "clock_protein_toxicity",
+    "problem_type": "binary",
+    "target": 34,
+    "features": 1091,
+    "rows": 114,
+    "training_fingerprint": "545f766dbd0d2547a9abdb518fb9aec64ad0a53948684a91d119aca12424cdfc",
+    "data_sha256": "5c54d3ba8c098c8b5fc42a820b77da5a92e6b6f7a7067289fc06591357eaa0bb",
+    "budget_indices": [
+      2
+    ],
+    "selected_features": [
+      "SpMin7_Bhp",
+      "khs.aasN",
+      "GATS1i",
+      "VR2_Dzp",
+      "maxHBint6",
+      "CIC5",
+      "SpMax6_Bhv",
+      "ATS4i",
+      "R_TpiPCTPC",
+      "C2SP3",
+      "AATS8m",
+      "SpMax6_Bhs",
+      "ATS2m",
+      "ATS2e",
+      "MWC6",
+      "AATSC6v",
+      "VR3_DzZ",
+      "JGI3",
+      "GATS4m",
+      "ATS8e",
+      "maxsOm",
+      "Kier1",
+      "GGI4",
+      "nF",
+      "AATS5m",
+      "AATS3e",
+      "VR2_DzZ",
+      "minssS",
+      "MATS6s",
+      "AATSC4c",
+      "naAromAtom",
+      "ETA_Beta_ns_d",
+      "VE3_Dzi",
+      "nHother"
+    ],
+    "source_fit_seconds": 244.60910761728883,
+    "diagnostics": {
+      "best_params": {
+        "optimizer": "sgd",
+        "learning_rate": 0.01,
+        "activation": "tanh",
+        "normalization": "realmlp_numeric",
+        "batch_size": 128,
+        "gate_lr": 0.03,
+        "hidden_dims": [
+          256,
+          256,
+          256
+        ],
+        "target": 34,
+        "lambda": 11.2,
+        "profile": 3,
+        "momentum": 0.0,
+        "initialization": "current",
+        "preserve_support": true,
+        "lambda_warmup_epochs": 0
+      },
+      "arm": "score_fix",
+      "cv": {
+        "params": {
+          "optimizer": "sgd",
+          "learning_rate": 0.01,
+          "activation": "tanh",
+          "normalization": "realmlp_numeric",
+          "batch_size": 128,
+          "gate_lr": 0.03,
+          "hidden_dims": [
+            256,
+            256,
+            256
+          ],
+          "target": 34,
+          "lambda": 11.2,
+          "profile": 3,
+          "momentum": 0.0,
+          "initialization": "current",
+          "preserve_support": true,
+          "lambda_warmup_epochs": 0
+        },
+        "valid": true,
+        "near_folds": 0,
+        "below_folds": 0,
+        "counts": [
+          1091,
+          1091,
+          1091
+        ],
+        "masked_loss": 0.6613946379276744,
+        "native_loss": 0.9159957484195106,
+        "mean_excess": 1057.0,
+        "epochs": [
+          500,
+          500,
+          500
+        ],
+        "arm": "score_fix",
+        "candidate": "score_fix_refine_3",
+        "fold_losses": [
+          0.7121992111206055,
+          0.6063823699951172,
+          0.6656023326673006
+        ],
+        "correction_kind": "lambda_refinement"
+      },
+      "performance_guard": {
+        "best_masked_loss": 0.6613946379276744,
+        "best_standard_error": 0.03061905445802562,
+        "acceptable_limit": 0.6920136923857,
+        "acceptable_candidates": 6
+      },
+      "native_count": 1091,
+      "budget_converged": false,
+      "count_within_band": false,
+      "no_random_padding": true,
+      "selection_mode": "flagged_ranking_recovery",
+      "diagnostic_only": true,
+      "version": "v49-paper-alignment"
+    }
+  },
+  {
+    "id": "credit_approval__k7",
+    "dataset": "credit_approval",
+    "problem_type": "binary",
+    "target": 7,
+    "features": 14,
+    "rows": 460,
+    "training_fingerprint": "4d8cae14ddb1c2a72ab2c5a8b2ac0dba1f7e867a0fe76df097839b13b221d0a2",
+    "data_sha256": "322b0b76a582bb9e69095b4a206782bd72cf0732f41f4da493b7fac581dbc28f",
+    "budget_indices": [
+      2
+    ],
+    "selected_features": [
+      "A9",
+      "A15",
+      "A13",
+      "A10",
+      "A14",
+      "A11",
+      "A3"
+    ],
+    "source_fit_seconds": 282.0199165660888,
+    "diagnostics": {
+      "best_params": {
+        "optimizer": "sgd",
+        "learning_rate": 0.01,
+        "activation": "tanh",
+        "normalization": "zscore",
+        "batch_size": 128,
+        "gate_lr": 0.01,
+        "hidden_dims": [
+          256,
+          256,
+          256
+        ],
+        "target": 7,
+        "lambda": 0.05,
+        "profile": 0,
+        "momentum": 0.9,
+        "initialization": "current",
+        "preserve_support": true
+      },
+      "arm": "control",
+      "cv": {
+        "params": {
+          "optimizer": "sgd",
+          "learning_rate": 0.01,
+          "activation": "tanh",
+          "normalization": "zscore",
+          "batch_size": 128,
+          "gate_lr": 0.01,
+          "hidden_dims": [
+            256,
+            256,
+            256
+          ],
+          "target": 7,
+          "lambda": 0.05,
+          "profile": 0,
+          "momentum": 0.9,
+          "initialization": "current",
+          "preserve_support": true
+        },
+        "valid": true,
+        "near_folds": 0,
+        "below_folds": 0,
+        "counts": [
+          14,
+          14,
+          14
+        ],
+        "masked_loss": 0.33988261991191676,
+        "native_loss": 0.34902518249491,
+        "mean_excess": 7.0,
+        "epochs": [
+          420,
+          170,
+          230
+        ],
+        "arm": "control",
+        "candidate": "control_refine_0",
+        "fold_losses": [
+          0.2703171271782417,
+          0.35827237796160133,
+          0.3910583545959074
+        ],
+        "correction_kind": "lambda_refinement"
+      },
+      "performance_guard": {
+        "best_masked_loss": 0.33988261991191676,
+        "best_standard_error": 0.0360474150734167,
+        "acceptable_limit": 0.37593003498533345,
+        "acceptable_candidates": 14
+      },
+      "native_count": 14,
+      "budget_converged": false,
+      "count_within_band": false,
+      "no_random_padding": true,
+      "selection_mode": "flagged_ranking_recovery",
+      "diagnostic_only": true,
+      "version": "v49-paper-alignment"
+    }
+  },
+  {
+    "id": "drug_induced_autoimmunity_prediction__k14",
+    "dataset": "drug_induced_autoimmunity_prediction",
+    "problem_type": "binary",
+    "target": 14,
+    "features": 172,
+    "rows": 398,
+    "training_fingerprint": "ab3ce76470b33b4af1cf3eea3e605a4499fb2d71e4898ea1abff71a98281061a",
+    "data_sha256": "d45df68fe14b39b0091567daa21a2627ad1958f1f23a736cffc4f2e7b3b5b1a4",
+    "budget_indices": [
+      2
+    ],
+    "selected_features": [
+      "MinPartialCharge",
+      "SMR_VSA6",
+      "NumAliphaticCarbocycles",
+      "fr_ArN",
+      "fr_C_S",
+      "NumSaturatedHeterocycles",
+      "NumSaturatedCarbocycles",
+      "Chi1n",
+      "MinAbsEStateIndex",
+      "fr_priamide",
+      "fr_quatN",
+      "fr_NH2",
+      "EState_VSA5",
+      "fr_pyridine"
+    ],
+    "source_fit_seconds": 276.52441023197025,
+    "diagnostics": {
+      "best_params": {
+        "optimizer": "sgd",
+        "learning_rate": 0.01,
+        "activation": "tanh",
+        "normalization": "zscore",
+        "batch_size": 128,
+        "gate_lr": 0.01,
+        "hidden_dims": [
+          256,
+          256,
+          256
+        ],
+        "target": 14,
+        "lambda": 1.8,
+        "profile": 0,
+        "momentum": 0.0,
+        "initialization": "current",
+        "preserve_support": true,
+        "lambda_warmup_epochs": 0
+      },
+      "arm": "gate_fix",
+      "cv": {
+        "params": {
+          "optimizer": "sgd",
+          "learning_rate": 0.01,
+          "activation": "tanh",
+          "normalization": "zscore",
+          "batch_size": 128,
+          "gate_lr": 0.01,
+          "hidden_dims": [
+            256,
+            256,
+            256
+          ],
+          "target": 14,
+          "lambda": 1.8,
+          "profile": 0,
+          "momentum": 0.0,
+          "initialization": "current",
+          "preserve_support": true,
+          "lambda_warmup_epochs": 0
+        },
+        "valid": true,
+        "near_folds": 0,
+        "below_folds": 0,
+        "counts": [
+          172,
+          172,
+          172
+        ],
+        "masked_loss": 0.5431494979006631,
+        "native_loss": 0.5005725402988478,
+        "mean_excess": 158.0,
+        "epochs": [
+          170,
+          240,
+          230
+        ],
+        "arm": "gate_fix",
+        "candidate": "gate_fix_schedule_0",
+        "fold_losses": [
+          0.5622029125242305,
+          0.5365166341451774,
+          0.5307289470325817
+        ],
+        "correction_kind": "no_warmup"
+      },
+      "performance_guard": {
+        "best_masked_loss": 0.5431494979006631,
+        "best_standard_error": 0.009672103996227213,
+        "acceptable_limit": 0.5528216018968903,
+        "acceptable_candidates": 6
+      },
+      "native_count": 172,
+      "budget_converged": false,
+      "count_within_band": false,
+      "no_random_padding": true,
+      "selection_mode": "flagged_ranking_recovery",
+      "diagnostic_only": true,
+      "version": "v49-paper-alignment"
+    }
+  },
+  {
+    "id": "qsar_oral_toxicity__k32",
+    "dataset": "qsar_oral_toxicity",
+    "problem_type": "binary",
+    "target": 32,
+    "features": 1024,
+    "rows": 5994,
+    "training_fingerprint": "dc537b276bafa3a61544857419b9cf43bc8f747618ebcd9f36ca5d2a91902916",
+    "data_sha256": "ff3b11fd7e7ac6535083400a4881ca4eaeaa1fff5b8b91c8d4fad771bbc9d463",
+    "budget_indices": [
+      2
+    ],
+    "selected_features": [
+      "Attribute 38",
+      "Attribute 121",
+      "Attribute 1013",
+      "Attribute 860",
+      "Attribute 712",
+      "Attribute 338",
+      "Attribute 139",
+      "Attribute 651",
+      "Attribute 839",
+      "Attribute 650",
+      "Attribute 433",
+      "Attribute 60",
+      "Attribute 915",
+      "Attribute 547",
+      "Attribute 205",
+      "Attribute 806",
+      "Attribute 621",
+      "Attribute 845",
+      "Attribute 940",
+      "Attribute 440",
+      "Attribute 402",
+      "Attribute 606",
+      "Attribute 766",
+      "Attribute 550",
+      "Attribute 808",
+      "Attribute 19",
+      "Attribute 854",
+      "Attribute 554",
+      "Attribute 852",
+      "Attribute 678",
+      "Attribute 765",
+      "Attribute 356"
+    ],
+    "source_fit_seconds": 2267.747074957937,
+    "diagnostics": {
+      "best_params": {
+        "optimizer": "sgd",
+        "learning_rate": 0.1,
+        "activation": "tanh",
+        "normalization": "realmlp_numeric",
+        "batch_size": 128,
+        "gate_lr": 0.03,
+        "hidden_dims": [
+          256,
+          256,
+          256
+        ],
+        "target": 32,
+        "lambda": 1.8,
+        "profile": 3,
+        "momentum": 0.9,
+        "initialization": "stg_public",
+        "preserve_support": true
+      },
+      "arm": "gate_fix",
+      "cv": {
+        "params": {
+          "optimizer": "sgd",
+          "learning_rate": 0.1,
+          "activation": "tanh",
+          "normalization": "realmlp_numeric",
+          "batch_size": 128,
+          "gate_lr": 0.03,
+          "hidden_dims": [
+            256,
+            256,
+            256
+          ],
+          "target": 32,
+          "lambda": 1.8,
+          "profile": 3,
+          "momentum": 0.9,
+          "initialization": "stg_public",
+          "preserve_support": true
+        },
+        "valid": true,
+        "near_folds": 0,
+        "below_folds": 0,
+        "counts": [
+          32,
+          39,
+          34
+        ],
+        "masked_loss": 0.2375549632070221,
+        "native_loss": 0.237240124035168,
+        "mean_excess": 3.0,
+        "epochs": [
+          180,
+          130,
+          150
+        ],
+        "arm": "gate_fix",
+        "candidate": "gate_fix_14",
+        "fold_losses": [
+          0.23024829944690783,
+          0.2411254027464965,
+          0.24129118742766203
+        ],
+        "correction_kind": "sgd_factorial"
+      },
+      "performance_guard": {
+        "best_masked_loss": 0.2375549632070221,
+        "best_standard_error": 0.003653645331156856,
+        "acceptable_limit": 0.24120860853817896,
+        "acceptable_candidates": 5
+      },
+      "native_count": 312,
+      "budget_converged": false,
+      "count_within_band": false,
+      "no_random_padding": true,
+      "selection_mode": "flagged_ranking_recovery",
+      "diagnostic_only": true,
+      "version": "v49-paper-alignment"
+    }
+  }
+]
