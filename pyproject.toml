@@ -48,6 +48,9 @@ dependencies = [
   "shapiq>=1.4",
   # Regularization path of a sparse neural network (LassoNetFeatureSelector).
   "lassonet>=0.0.22",
+  "torch>=2.2",
+  "filelock>=3.13",
+  "pytabkit>=1.8,<2",
 ]
 
 [project.optional-dependencies]
